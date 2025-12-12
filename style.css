@@ -1,0 +1,68 @@
+body {
+    background-image: url("img/image.png");
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    background-repeat: no-repeat;
+}
+
+
+#game-area {
+    position: relative;
+    width: 100%;
+    height: 500px;
+    border: 2px solid #ccc;
+    background-color: #fff;
+    overflow: hidden; /* Garante que as bolinhas não saiam da área */
+    cursor: crosshair;
+}
+
+.ball {
+    position: absolute;
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    cursor: pointer;
+    transition: all 0.1s ease-out;
+}
+
+/* Cores das bolinhas (do Bootstrap) */
+.ball-red { background-color: #ff1109; }
+.ball-blue { background-color: #62f10f; }
+.ball-green { background-color: #f8cd0c; }
+.ball-yellow { background-color: #f184ec; }
+.ball-purple { background-color: #ba04f1; }
+
+/* Animação de explosão */
+.ball-explode {
+    animation: explode 0.25s ease-out forwards;
+}
+
+@keyframes explode {
+    0% {
+        transform: scale(1);
+        opacity: 1;
+    }
+    100% {
+        transform: scale(2);
+        opacity: 0;
+    }
+}
+
+.ball-explode {
+    animation: explode 0.25s forwards;
+}
+.card {
+    background-color: rgba(255, 255, 255, 0.267); /* branco com 75% de opacidade */
+    backdrop-filter: blur(4px); /* deixa o fundo mais bonito (opcional) */
+}
+
+#game-area {
+    background-color: rgba(194, 189, 189, 0.6); /* área das bolinhas semi-transparente */
+    border: 2px solid rgba(83, 81, 81, 0.123); 
+}
+.card-header {
+    background-color: #7d36ce !important; /* laranja, por exemplo */
+    color: white !important;
+}
+
